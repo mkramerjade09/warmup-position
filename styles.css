@@ -1,0 +1,41 @@
+.header {
+    background-color: violet;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 40px;
+    padding: 20px;
+}
+
+.main {
+    padding: 80px 20px 50px 20px;
+
+}
+
+body {
+    margin: 0;
+}
+.site-id {
+    margin: 0;
+}
+
+.footer {
+    background-color: yellowgreen;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+ 
+.navlinks {
+    padding: 15px;
+}
